@@ -1,4 +1,4 @@
-Welcome to the soundCheck wiki!
+Welcome to the Soundcheck wiki!
 
 
 # Soundcheck Design Documents
