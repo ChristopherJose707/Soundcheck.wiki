@@ -83,7 +83,7 @@
 
     ui: {
         modal: true/false
-    }
+    },
 
     errors: {
         sessionErrors: ["Incorrect username/password combination."],
