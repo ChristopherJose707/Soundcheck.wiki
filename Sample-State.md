@@ -81,6 +81,10 @@
         currentPlayingSong: 2
     },
 
+    ui: {
+        modal: true/false
+    }
+
     errors: {
         sessionErrors: ["Incorrect username/password combination."],
         songErrors: ["Song Title cannot be blank."],
