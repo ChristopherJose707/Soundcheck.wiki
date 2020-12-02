@@ -54,7 +54,7 @@
 | id              |    integer    | not null, primary key          |
 | user_id         |    integer    | not null, indexed, foreign key |
 | follower_id     |    integer    | not null, indexed, foreign key |
-* `user_id references `users`
+* `user_id` references `users`
 * `follower_id` references `users`
 * index on `follower_id`
 * index on `user_id`
