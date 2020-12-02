@@ -22,7 +22,7 @@
                 userId: 1,
                 followerId: 3
             }
-        }
+        },
 
         songs: {
             1: {
