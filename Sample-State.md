@@ -1,6 +1,7 @@
 ```javascript 
 {
     entities: {
+
         user: {
             1: {
                 id: 1,
@@ -73,6 +74,17 @@
                 body: "Agreed! Very cool!"
             }
         }
+    },
+
+    session: {
+        currentUser: 1,
+        currentPlayingSong: 2
+    },
+
+    errors: {
+        sessionErrors: ["Incorrect username/password combination."],
+        songErrors: ["Song Title cannot be blank."],
+        userError: ["Username already taken"]
     }
 }
 ```
