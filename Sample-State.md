@@ -1,3 +1,4 @@
+```javascript
 {
     entities: {
 
@@ -78,3 +79,4 @@
         userError: ["Username already taken"]
     }
 }
+```
