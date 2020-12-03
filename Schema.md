@@ -24,16 +24,6 @@
 * index on `user_id`
 * index on `genre`
 
-# **`likes`**
-| **column name** | **data type** | **details**           |
-|:---------------:|---------------|-----------------------|
-| id              |    integer    | not null, primary key |
-| user_id         |    integer    | not null, foreign key |
-| song_id         |    integer    | not null, foreign key |
-* `user_id` references `users`
-* `song_id` references `songs`
-* index on `[:user_id, :song_id], unique: true`
-
 # **`comments`**
 | **column name** | **data type** | **details**                    |
 |:---------------:|---------------|--------------------------------|
