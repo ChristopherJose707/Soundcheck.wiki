@@ -12,19 +12,6 @@
             },
         },
 
-        userFollowers: {
-            1: {
-                id: 1,
-                userId: 1,
-                followerId: 2
-            },
-            2: {
-                id: 2,
-                userId: 1,
-                followerId: 3
-            }
-        },
-
         songs: {
             1: {
                 id: 1,
