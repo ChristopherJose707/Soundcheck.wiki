@@ -19,4 +19,4 @@
 ## `comments`
 * `GET /api/comments/` - returns all comments for a song
 * `POST /api/comments/` - create a comment 
-* `DELETE /api/coomments/:comment_id` - delete a comment
+* `DELETE /api/comments/:comment_id` - delete a comment
