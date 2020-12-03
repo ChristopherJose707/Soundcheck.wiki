@@ -16,13 +16,7 @@
 * `PATCH /api/songs/:song_id` - edit song information
 * `DELETE /api/songs/:song_id` - delete a song
 
-## `likes`
-* `POST /api/likes` - likes or unlikes a song
-
 ## `comments`
 * `GET /api/comments/` - returns all comments for a song
 * `POST /api/comments/` - create a comment 
 * `DELETE /api/coomments/:comment_id - delete a comment
-
-## `followers`
-* `POST /api/followers` - add or remove a follower 
