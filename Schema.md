@@ -37,16 +37,3 @@
 * `author_id` references `users`
 * `song_id` references `songs`
 * `parent_id` references `comments` 
-
-# **`followers`**
-| **column name** | **data type** | **details**                    |
-|:---------------:|---------------|--------------------------------|
-| id              |    integer    | not null, primary key          |
-| user_id         |    integer    | not null, indexed, foreign key |
-| follower_id     |    integer    | not null, indexed, foreign key |
-* `user_id` references `users`
-* `follower_id` references `users`
-* index on `follower_id`
-* index on `user_id`
-* index on `[:follower_id, :user_id], unique: true`
-
