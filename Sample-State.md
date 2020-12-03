@@ -1,4 +1,3 @@
-```javascript 
 {
     entities: {
 
@@ -46,18 +45,6 @@
             }
         },
         
-        songLikes: {
-            1: {
-                id: 1,
-                userId: 4,
-                songId: 2
-            },
-            2: {
-                id: 2,
-                userId: 3,
-                songId: 1
-            }
-        },
 
         songComments: {
             3: {
@@ -83,7 +70,7 @@
 
     ui: {
         modal: true/false
-    },
+    }
 
     errors: {
         sessionErrors: ["Incorrect username/password combination."],
@@ -91,4 +78,3 @@
         userError: ["Username already taken"]
     }
 }
-```
