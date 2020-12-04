@@ -13,7 +13,8 @@ Soundcheck, a Soundcloud clone, is a media application that allows users to uplo
 ## 4. Playing songs with progress bar with continuous play. 
 * Users able to play a song in the background while browsing other pages on the app. 
 
-## 5. Songs are able to be commented on by users and the song page shows all comments. 
+## 5. Songs are able to be commented on.
+* Users can comment on songs and the song page shows all its comments. 
 
 ## 6. Each user has their own home page 
 * Show list of uploaded songs
