@@ -5,6 +5,7 @@
 
 ## `users`
 * `GET /api/users` - returns user information
+* `GET /api/users/:id` - returns a user
 * `POST /api/users` - sign up 
 * `POST /api/session` - login user
 * `DELETE /api/session` - log out user
