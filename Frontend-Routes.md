@@ -2,16 +2,14 @@
 * `Root`
   * `App`
     * `NavBar`
+    * `Sign Up`
+    * `Sign In`
     * `Main Component`
     * `Footer`
 
 # Routes
 *  `/`
    * `Splash`
-* `/signup`
-  * `SessionForm`
-* `/signin`
-  * `SessionForm`
 * `/discover`
   * `SongIndex`
     * `SongIndexItem`
