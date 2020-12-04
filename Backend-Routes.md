@@ -11,13 +11,14 @@
 * `DELETE /api/session` - log out user
 
 ## `songs`
-* `GET /api/songs` - returns songs of the user (using :user_id)
+* `GET /api/users/:user_id/songs` - returns songs of the user
+* `GET /api/songs` -  returns all songs 
 * `GET /api/songs/:song_id` - return a song by :song_id
 * `POST /api/songs` - creates a song 
 * `PATCH /api/songs/:song_id` - edit song information
 * `DELETE /api/songs/:song_id` - delete a song
 
 ## `comments`
-* `GET /api/comments/` - returns all comments for a song
-* `POST /api/comments/` - create a comment 
-* `DELETE /api/comments/:comment_id` - delete a comment
+* `GET /api/songs/:song_id/comments` - returns all comments for a song
+* `POST /api/songs/:song_id/comments/` - create a comment 
+* `DELETE /api/songs/:song_id/comments/:comment_id` - delete a comment
