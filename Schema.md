@@ -14,6 +14,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 * index on `display_name`
+* `profile_picture` and `profile_banner` will be saved image urls if a user decides to have one. 
 
 # **`songs`**
 | **column name** | **data type** | **details**                    |
