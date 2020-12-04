@@ -5,10 +5,15 @@
 |:---------------:|---------------|---------------------------|
 | id              |    integer    | not null, primary key     |
 | username        |     string    | not null, indexed, unique |
+| display_name    |     string    | not null, indexed         |
+| profile_picture |     string    |                           |
+| profile_banner  |     string    |                           |
+| description     |      text     |                           |
 | password_digest |     string    | not null                  |
 | session_token   |     string    | not null, indexed, unique |
 * index on `username, unique: true`
 * index on `session_token, unique: true`
+* index on `display_name`
 
 # **`songs`**
 | **column name** | **data type** | **details**                    |
