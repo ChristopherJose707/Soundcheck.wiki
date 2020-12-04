@@ -5,10 +5,11 @@
         user: {
             1: {
                 id: 1,
-                username: 'Seven Lions',
-                profilePicture: 'profileURl',
+                username: '7lion',
+                display_name: 'Seven Lions'
+                profilePicture: 'profileURL',
                 profileBanner: 'bannerURL',
-                tracks: 7,
+                trackIds: [7, 2, 3, 4]
             },
         },
 
@@ -21,6 +22,7 @@
                 genre: 'Bass',
                 duration: 400.200,
                 songPhoto: 'photoURL',
+                commentIds: [1,2,3]
             },
             2:{
                 id: 2,
@@ -39,6 +41,7 @@
                 id: 3,
                 authorId: 2,
                 songId: 1,
+                parentId: null
                 body: "Wow, cool track!"
             }
             4: {
