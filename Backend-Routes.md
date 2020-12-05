@@ -19,6 +19,5 @@
 * `DELETE /api/songs/:song_id` - delete a song
 
 ## `comments`
-* `GET /api/songs/:song_id/comments` - returns all comments for a song
-* `POST /api/songs/:song_id/comments/` - create a comment 
-* `DELETE /api/songs/:song_id/comments/:comment_id` - delete a comment
+* `POST /api/comments/` - create a comment 
+* `DELETE /api/comments/:comment_id` - delete a comment
