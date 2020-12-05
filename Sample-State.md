@@ -17,7 +17,7 @@
             1: {
                 id: 1,
                 title: 'After Dark',
-                user_id: 1,
+                userId: 1,
                 description: 'Energy!!',
                 genre: 'Bass',
                 duration: 400.200,
@@ -27,7 +27,7 @@
             2:{
                 id: 2,
                 title: 'Island',
-                user_id: 1,
+                userId: 1,
                 description: 'Euphoric Vibes!',
                 genre: 'Dubstep',
                 duration: 350.450,
