@@ -6,7 +6,7 @@
             1: {
                 id: 1,
                 username: '7lion',
-                display_name: 'Seven Lions'
+                displayName: 'Seven Lions'
                 profilePicture: 'profileURL',
                 profileBanner: 'bannerURL',
                 trackIds: [7, 2, 3, 4]
