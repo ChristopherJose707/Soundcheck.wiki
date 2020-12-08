@@ -5,6 +5,7 @@
         users: {
             1: {
                 id: 1,
+                description: "EDM DJ"
                 username: '7lion',
                 displayName: 'Seven Lions'
                 profilePicture: 'profileURL',
