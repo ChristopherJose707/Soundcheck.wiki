@@ -2,7 +2,7 @@
 {
     entities: {
 
-        user: {
+        users: {
             1: {
                 id: 1,
                 username: '7lion',
