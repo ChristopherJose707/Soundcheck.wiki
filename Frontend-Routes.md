@@ -2,8 +2,7 @@
 * `Root`
   * `App`
     * `NavBar`
-    * `Sign Up`
-    * `Sign In`
+    * `Modal`
     * `Main Component`
     * `Footer`
 
