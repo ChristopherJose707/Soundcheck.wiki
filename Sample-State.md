@@ -22,6 +22,7 @@
                 description: 'Energy!!',
                 genre: 'Bass',
                 duration: 400.200,
+                songUrl: 'songURL',
                 songPhoto: 'photoURL',
                 commentIds: [1,2,3]
             },
@@ -32,6 +33,7 @@
                 description: 'Euphoric Vibes!',
                 genre: 'Dubstep',
                 duration: 350.450,
+                songUrl: 'songURL',
                 songPhoto: 'photoURL',
             }
         },
