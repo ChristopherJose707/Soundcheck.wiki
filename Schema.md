@@ -21,7 +21,6 @@
 | description     |      text     |                                |
 | user_id         |    integer    | not null, indexed, foreign key |
 | genre           |     string    | not null, indexed              |
-| song_photo      |     string    |                                |
 * `user_id` references users
 * index on `title`
 * index on `user_id`
