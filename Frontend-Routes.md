@@ -20,8 +20,8 @@
   * `UserProfile`
   * `SongIndex`
     * `SongIndexItem`
-* `/song/new`
-  * `SongForm`
+* `/upload`
+  * `UploadForm`
 * `/song/:song_id`
   * `SongShow`
     * `SongCommentIndex`
