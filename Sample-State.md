@@ -59,11 +59,19 @@
 
     session: {
         currentUser: 1,
-        currentPlayingSong: 2
+        
     },
 
     ui: {
         modal: true/false
+        musicPlayer: {
+                    playing: true/false,
+                    currentSongId: null,
+                    randomSongs: [],
+                    previousPlayed: []
+
+        }
+        
     }
 
     errors: {
