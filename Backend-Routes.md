@@ -6,6 +6,7 @@
 ## `users`
 * `GET /api/users` - index of all users information
 * `GET /api/users/:id` - returns a user
+* `PATCH /api/users/:id` - edit a user
 * `POST /api/users` - sign up 
 * `POST /api/session` - login user
 * `DELETE /api/session` - log out user
