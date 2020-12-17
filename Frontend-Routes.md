@@ -12,10 +12,6 @@
 * `/discover`
   * `SongIndex`
     * `SongIndexItem`
-* `/users/you`
-  * `UserProfile`
-  * `SongIndex`
-    * `SongIndexItem`
 * `/users/:user_id`
   * `UserProfile`
   * `SongIndex`
