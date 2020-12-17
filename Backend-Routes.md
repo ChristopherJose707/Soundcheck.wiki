@@ -21,4 +21,5 @@
 
 ## `comments`
 * `POST /api/comments/` - create a comment 
+* `GET /api/comments/` - get all comments 
 * `DELETE /api/comments/:comment_id` - delete a comment
