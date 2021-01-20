@@ -20,6 +20,6 @@ Soundcheck, a Soundcloud clone, is a media application that allows users to uplo
 * Show list of uploaded songs
 * Show followers, following, number of tracks
 * Show navigation bar
-* Able to edit user info (profile image, description, banner)
+* Able to edit user info (profile image, banner)
 
 ## 7. Production README
